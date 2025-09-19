@@ -1,0 +1,13 @@
+.countries{
+    display: grid;
+    grid-template-columns:  repeat(3 , 1fr);
+}
+.img-div{
+    border: solid gray ;
+}
+.visited-img{
+     margin: 8px;
+    border-radius: 20px;
+    border: 2px solid gray;
+
+}

@@ -1,0 +1,13 @@
+.country{
+    border: 2px solid slateblue;
+    border-radius: 10px ;
+    margin: 10px;
+}
+.img{
+    margin-top: 10px;
+}
+
+.country-visited{
+    background: lightseagreen;
+    border: 3px solid darkorange;
+}
